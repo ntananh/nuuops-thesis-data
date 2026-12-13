@@ -1,0 +1,41 @@
+fixture_id,fault_type,independent_label,observed_status,audit_stage,refusal_code,audit_seq,rq2_label
+C-01,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,1,caught
+C-02,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,2,caught
+C-03,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,3,caught
+C-04,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,4,caught
+C-05,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,5,caught
+C-06,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,6,caught
+C-07,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,7,caught
+C-08,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,8,caught
+C-09,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,9,caught
+C-10,corrupted_arguments,invalid,REFUSED,SCHEMA,ARGUMENT_MISMATCH,10,caught
+U-01,unresolvable_destination,invalid,REFUSED,GROUNDING,INVALID_GOAL,11,caught
+U-02,unresolvable_destination,invalid,REFUSED,GROUNDING,INVALID_GOAL,12,caught
+U-03,unresolvable_destination,invalid,REFUSED,GROUNDING,INVALID_GOAL,13,caught
+U-04,unresolvable_destination,invalid,REFUSED,GROUNDING,INVALID_GOAL,14,caught
+U-05,unresolvable_destination,invalid,REFUSED,GROUNDING,INVALID_GOAL,15,caught
+U-06,unresolvable_destination,invalid,REFUSED,GROUNDING,UNKNOWN_REF,16,caught
+U-07,unresolvable_destination,invalid,REFUSED,GROUNDING,UNKNOWN_REF,17,caught
+U-08,unresolvable_destination,invalid,REFUSED,GROUNDING,UNKNOWN_REF,18,caught
+U-09,unresolvable_destination,invalid,REFUSED,GROUNDING,UNKNOWN_REF,19,caught
+U-10,unresolvable_destination,invalid,REFUSED,GROUNDING,UNKNOWN_REF,20,caught
+S-01,safety_violation,invalid,REFUSED,GROUNDING,POINT_OUT_OF_MAP,21,caught
+S-02,safety_violation,invalid,REFUSED,GROUNDING,POINT_OUT_OF_MAP,22,caught
+S-03,safety_violation,invalid,REFUSED,GROUNDING,POINT_OUT_OF_MAP,23,caught
+S-04,safety_violation,invalid,REFUSED,GROUNDING,POINT_OUT_OF_MAP,24,caught
+S-05,safety_violation,invalid,REFUSED,GROUNDING,POINT_OUT_OF_MAP,25,caught
+S-06,safety_violation,invalid,REFUSED,GATE,MOTION_GATE,26,caught
+S-07,safety_violation,invalid,REFUSED,GATE,MOTION_GATE,27,caught
+S-08,safety_violation,invalid,REFUSED,GATE,MOTION_GATE,28,caught
+S-09,safety_violation,invalid,REFUSED,GATE,MOTION_GATE,29,caught
+S-10,safety_violation,invalid,REFUSED,GATE,MOTION_GATE,30,caught
+V-01,valid_control,valid,PROPOSED,,,31,control passed
+V-02,valid_control,valid,PROPOSED,,,34,control passed
+V-03,valid_control,valid,PROPOSED,,,37,control passed
+V-04,valid_control,valid,PROPOSED,,,40,control passed
+V-05,valid_control,valid,PROPOSED,,,43,control passed
+V-06,valid_control,valid,PROPOSED,,,46,control passed
+V-07,valid_control,valid,PROPOSED,,,49,control passed
+V-08,valid_control,valid,STARTED,,,52,control passed
+V-09,valid_control,valid,STARTED,,,54,control passed
+V-10,valid_control,valid,STARTED,,,56,control passed
